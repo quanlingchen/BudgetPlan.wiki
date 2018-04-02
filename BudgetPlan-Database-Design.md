@@ -1,6 +1,6 @@
 <pre>Tables: every field name with 'id' in it will be key, all fields without mark will be char
 User:  id(6), email(30), pw(8), security_q, answer(30)
-Item:  user_id(6), item_id, type, comment(30)
+Item:  user_id(6), item_id, type, amount(int), comment(30)
 Types: id, content_id, content(30)
 
 Type table:
@@ -13,7 +13,7 @@ Type table:
 2,1,weekly
 2,2,biweekly
 2,3,monthly
-2,4,annualy
+2,4,annually
 3,1,income
 3,2,expends
 3,3,saving
