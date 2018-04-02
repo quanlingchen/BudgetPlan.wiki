@@ -1,4 +1,4 @@
-Tables: every field name with 'id' in it will be key, all fields without mark will be char
+<p>Tables: every field name with 'id' in it will be key, all fields without mark will be char
 User:  id(6), email(30), pw(8), security_q, answer(30)
 Item:  user_id(6), item_id, type, comment(30)
 Types: id, content_id, content(30)
@@ -22,3 +22,4 @@ Relationships:
 User.id = Item.user_id
 User.security_q = select content_id from Type where id = 1;
 Item.type = select content_id from Type where id = 3;
+</p>
