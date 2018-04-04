@@ -13,5 +13,5 @@ confirm password:
 security quiz:
 security answer:
 
-update(B) reset(B)
+update(B) reset(B) plan list(B)
 </pre>
