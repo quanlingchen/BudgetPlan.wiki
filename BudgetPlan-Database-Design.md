@@ -1,6 +1,7 @@
 <pre>Tables: every field name with 'id' in it will be key, all fields without mark will be char
-User:  id(6), email(30), pw(8), security_q, answer(30)
-Item:  user_id(6), item_id, type, amount(int), comment(30)
+User:  id(6)(k), email(30), pw(8), security_q, answer(30)
+Plan:  user_id(6)(fk), plan_id(k), type(not null, default value =0), comment(30)
+Item:  user_id(6)(fk), plan_id(fk),item_id(k), type(not null, default value =0), amount(int), comment(30)
 Types: id, content_id, content(30)
 
 Type table:
@@ -20,6 +21,10 @@ Type table:
 
 Relationships:
 User.id = Item.user_id
+User.id = Plan.user_id
+Plan.id = Item.plan_id
 User.security_q = select content_id from Type where id = 1;
+Plan.type = select content_id from Type where id = 2;
 Item.type = select content_id from Type where id = 3;
+
 </pre>
