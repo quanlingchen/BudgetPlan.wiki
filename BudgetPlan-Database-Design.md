@@ -2,7 +2,7 @@
 User:  id(6)(k), email(30), pw(8), security_q, answer(30)
 Plan:  user_id(6)(fk), plan_id(k), type(not null, default value =0), comment(30)
 Item:  user_id(6)(fk), plan_id(fk),item_id(k), type(not null, default value =0), amount(int), comment(30)
-Types: id(pk), content_id(k), content(30)
+Types: id(pk), type_id(k), content(30)
 
 Type table:
 0,1,question
